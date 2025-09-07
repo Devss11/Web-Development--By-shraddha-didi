@@ -1,0 +1,33 @@
+
+/* universal selector */
+
+*{
+    color: blue;
+}
+
+/* element selector */
+h1{
+    color: green;
+}
+button
+{
+    color: brown;
+}
+/* id selector */
+#headingone
+{
+    color: darkmagenta;
+}
+#headingtwo
+{
+    color:orangered;
+}
+#headingthree
+{
+    color: fuchsia;
+}
+/* class selector */
+.myclass
+{
+    color: rgb(253, 48, 48);
+}
